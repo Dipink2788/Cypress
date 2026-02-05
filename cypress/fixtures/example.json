@@ -1,0 +1,8 @@
+{
+  "name": "Test",
+  "email": "hello@cypress.io",
+  "password": "Test@12345",
+  "Gender": "Male",
+  "dateOfBirth": "1990-01-01",
+  "products":["iphone X","Blackberry"]
+}
